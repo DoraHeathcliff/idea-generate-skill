@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研选题与技术路线共创"
+  short_description: "从约二十篇顶刊顶会论文辨认研究空白，共选技术路线与可证伪的预实验"
+  default_prompt: "使用 $idea-generate-skill，从我给出的领域出发，先精读约 20 篇最新与经典顶刊顶会论文，告诉我哪些问题仍值得研究，等我选择后再比较路线并共定 no-go 实验。"
